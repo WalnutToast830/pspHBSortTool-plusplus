@@ -1,4 +1,4 @@
-﻿pspHBSortTool++ v1.0.0
+﻿pspHBSortTool++
 
 > [!WARNING]
 > **Disclaimer:** This tool has been improved using AI. If this bothers you, please use the original pspHBSortTool.
