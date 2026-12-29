@@ -1,6 +1,5 @@
-﻿==================
-pspHBSortTool++ v1.0.0
-==================
+﻿pspHBSortTool++ v1.0.0
+
 
 This is a utility for Windows that enables you to "sort" HB items on your
 PSP into a preferred display order. It is designed around Bubbletune's Game
